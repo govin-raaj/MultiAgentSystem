@@ -1,6 +1,5 @@
 import os 
 import re 
-import certifi
 import requests
 import pycountry
 import airportsdata
